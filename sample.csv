@@ -1,0 +1,4 @@
+answer_id,claim,source_id,verified
+A,Expense approval required,POLICY-1,1
+A,Receipts required,,0
+B,Submit ticket,IT-1,1
